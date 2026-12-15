@@ -1,19 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="title desc">
   <title id="title">Hey there, I'm Funi</title>
-  <desc id="desc">Software developer, cloud and ML curious, powered by matcha. Cape Town, South Africa.</desc>
+  <desc id="desc">Software developer, cloud and ML curious, always building. Cape Town, South Africa.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FBF7F0"/>
       <stop offset="0.55" stop-color="#F5EDE0"/>
       <stop offset="1" stop-color="#F7E6E2"/>
-    </linearGradient>
-    <linearGradient id="matcha" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#A9C08E"/>
-      <stop offset="1" stop-color="#7E9A6B"/>
-    </linearGradient>
-    <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FBF6EE"/>
-      <stop offset="1" stop-color="#EFE4D3"/>
     </linearGradient>
     <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="34"/>
@@ -30,6 +22,8 @@
       .twinkle { animation: twinkle 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
       .t2 { animation-delay: 1s; }
       .t3 { animation-delay: 2s; }
+      .drift { animation: drift 7s ease-in-out infinite; }
+      @keyframes drift { 0%,100% { transform: translate(0,0); } 50% { transform: translate(0,-8px); } }
       .sway { animation: sway 6s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom left; }
       @keyframes float1 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(28px,16px); } }
       @keyframes float2 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-24px,-14px); } }
@@ -61,19 +55,16 @@
       <circle cx="740" cy="350" r="2.5"/><circle cx="760" cy="350" r="2.5"/><circle cx="780" cy="350" r="2.5"/>
     </g>
 
-    <!-- matcha bowl (left) -->
-    <g transform="translate(0,6)">
-      <ellipse cx="190" cy="322" rx="98" ry="13" fill="#E4D8C4" opacity=".9"/>
-      <g fill="none" stroke="#B8C4A8" stroke-width="4" stroke-linecap="round">
-        <path class="steam"    d="M160 226 q-12 -16 0 -32 q12 -16 0 -32"/>
-        <path class="steam d1" d="M190 220 q-12 -16 0 -32 q12 -16 0 -32"/>
-        <path class="steam d2" d="M220 226 q-12 -16 0 -32 q12 -16 0 -32"/>
-      </g>
-      <path d="M108 250 Q108 322 190 322 Q272 322 272 250 Z" fill="url(#bowl)" stroke="#D9CDB8" stroke-width="3"/>
-      <path d="M120 285 Q190 306 260 285" fill="none" stroke="#B8C4A8" stroke-width="7" stroke-linecap="round" opacity=".8"/>
-      <ellipse cx="190" cy="250" rx="82" ry="16" fill="url(#matcha)" stroke="#D9CDB8" stroke-width="3"/>
-      <ellipse cx="190" cy="249" rx="52" ry="8" fill="#C5D7AB" opacity=".75"/>
-      <path d="M190 254 c-7 -5 -11 -8 -11 -11 a5 5 0 0 1 11 -2 a5 5 0 0 1 11 2 c0 3 -4 6 -11 11 z" fill="#F3E3E0"/>
+    <!-- cloud + code (left) -->
+    <g class="drift">
+      <ellipse cx="192" cy="318" rx="92" ry="11" fill="#E4D8C4" opacity=".8"/>
+      <path d="M112 292 a38 38 0 0 1 14 -73 a56 56 0 0 1 104 -20 a44 44 0 0 1 64 49 a24 24 0 0 1 -6 44 z" fill="#FFFFFF" fill-opacity=".85" stroke="#D9CDB8" stroke-width="3" stroke-linejoin="round"/>
+      <text x="200" y="270" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="38" font-weight="700" fill="#7E9A6B">&lt;/&gt;</text>
+    </g>
+    <g fill="none" stroke="#B8C4A8" stroke-width="3" stroke-linecap="round">
+      <path class="steam"    d="M150 205 l-10 -12"/>
+      <path class="steam d1" d="M196 186 l0 -16"/>
+      <path class="steam d2" d="M246 196 l10 -12"/>
     </g>
 
     <!-- botanical sprig (right) -->
@@ -111,7 +102,7 @@
     <path d="M700 226 Q770 240 838 222" fill="none" stroke="#E8A9AE" stroke-width="5" stroke-linecap="round" opacity=".9"/>
 
     <!-- subtitle -->
-    <text x="600" y="276" text-anchor="middle" class="sans" font-size="20" fill="#5E6A53" letter-spacing=".5">software developer  ·  cloud &amp; ML curious  ·  powered by matcha</text>
+    <text x="600" y="276" text-anchor="middle" class="sans" font-size="20" fill="#5E6A53" letter-spacing=".5">software developer  ·  cloud &amp; ML curious  ·  always building</text>
     <text x="600" y="316" text-anchor="middle" class="sans" font-size="15" fill="#9AA58C" letter-spacing="3">CAPE TOWN, SOUTH AFRICA</text>
   </g>
 
