@@ -87,7 +87,7 @@ public class Funi : Developer
 <h2 align="center">🌸 github activity</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=funimapunda&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&border_radius=14&bg_color=FAF6EF&title_color=5F7A4F&text_color=4A5240&icon_color=D9919A&ring_color=8AA67A&rank_icon=github&custom_title=Funi%27s%20GitHub%20stats" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=funimapunda&show_icons=true&count_private=true&hide_border=true&border_radius=14&bg_color=FAF6EF&title_color=5F7A4F&text_color=4A5240&icon_color=D9919A&ring_color=8AA67A&rank_icon=github&custom_title=Funi%27s%20GitHub%20stats" alt="GitHub stats" />
   &nbsp;
   <img height="165" src="https://streak-stats.demolab.com?user=funimapunda&hide_border=true&border_radius=14&background=FAF6EF&ring=8AA67A&fire=D9919A&currStreakNum=5F7A4F&currStreakLabel=5F7A4F&sideNums=5F7A4F&sideLabels=7A8A6A&dates=9AA58C&stroke=E6DCCB" alt="GitHub streak" />
 </p>
