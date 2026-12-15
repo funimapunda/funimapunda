@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 40" width="800" height="40" role="img" aria-label="divider">
+  <line x1="60" y1="20" x2="360" y2="20" stroke="#CFD9C2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="440" y1="20" x2="740" y2="20" stroke="#CFD9C2" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="372" cy="20" r="3" fill="#E8A9AE"/>
+  <circle cx="428" cy="20" r="3" fill="#E8A9AE"/>
+  <g transform="translate(400 20)">
+    <ellipse cx="-8" cy="0" rx="12" ry="5.5" fill="#9DB583" transform="rotate(-30 -8 0)"/>
+    <ellipse cx="8" cy="0" rx="12" ry="5.5" fill="#B8C4A8" transform="rotate(30 8 0)"/>
+    <circle cx="0" cy="-1" r="3.5" fill="#E8A9AE"/>
+  </g>
+</svg>
